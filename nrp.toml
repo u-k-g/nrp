@@ -1,0 +1,26 @@
+[[github_release]]
+name = "opencode"
+repo = "anomalyco/opencode"
+strategy = "latest-marked"
+
+[[github_release.asset]]
+key = "linux-x64"
+pattern = "opencode-linux-x64.tar.gz"
+
+[[github_release.asset]]
+key = "linux-x64-baseline"
+pattern = "opencode-linux-x64-baseline.tar.gz"
+
+[[github_release.asset]]
+key = "darwin-arm64"
+pattern = "opencode-darwin-arm64.zip"
+
+[[github_release]]
+name = "t3-code"
+repo = "pingdotgg/t3code"
+strategy = "newest-release"
+include_prereleases = true
+
+[[github_release.asset]]
+key = "darwin-arm64"
+pattern = "T3-Code-{version_no_v}-arm64.zip"

@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/Cargo.toml
+!/Cargo.lock
+!/README.md
+!/docs/
+!/docs/**
+!/nrp.example.toml
+!/nrp.toml
+!/release-lock.json
+!/src/
+!/src/**
